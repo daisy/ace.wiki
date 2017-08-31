@@ -4,7 +4,10 @@ Logging was added for prototype 3, using [Winston](https://github.com/winstonjs/
 
 Ace creates a logfile in its own execution directory, called `ace.log`. It is overwritten every time Ace is run. By default, the logfile contains the same contents as the console.
 
-With no option specified, Ace logs `error`, `warning`, and `info` messages. There are two new command line options: `--verbose` and `--silent`. The first causes Ace to display `error`, `warning`, `info`, `debug`, and `verbose` messages. The second causes Ace to display no messages (messages are logged to file at `info` level though). 
+With no option specified, Ace logs `error`, `warning`, and `info` messages. There are two new command line options: 
+
+* `--verbose`: Ace will display and log `error`, `warning`, `info`, `debug`, and `verbose` messages. 
+* `--silent`: Ace will display no messages but will log messages to file at `info` level
 
 Note: although Winston documentation seems to imply that `verbose` is a less-detailed level of logging than `debug`, in practice it seems that the reverse is true. 
 
