@@ -24,8 +24,11 @@ The currently-supported languages are:
 * Dutch
 * Japanese
 
-Axe "readme" (English is "baked in", other languages are external):
+See the Axe "readme":
+
 https://github.com/dequelabs/axe-core/blob/develop/README.md#localization
+
+(note that English is "baked in", other languages are externally-defined in JSON files)
 
 * Choosing a Language at Runtime
 
@@ -37,12 +40,14 @@ The Ace CLI (Command Line Interface) takes configuration parameters. The `--lang
 English is the default language, in the sense that it is used as a fallback any time a label is not translated in another language (i.e. not specified in the corresponding JSON resource).
 
 Ace CLI `lang` parameter:
+
 https://github.com/daisy/ace/blob/4c6f5627ffdf14190342a3854d49b82df28aee49/packages/ace-cli/src/index.js#L37
 
-Note that there is another CLI to launch the HTTP service (same command line paramaters):
+Note that there is another CLI to launch the HTTP service (same command line parameters):
+
 https://github.com/daisy/ace/blob/4c6f5627ffdf14190342a3854d49b82df28aee49/packages/ace-http/src/index.js#L44
 
-* Updating Existing Localization Resources / Contributing New Languages
+# Updating Existing Localization Resources / Contributing New Languages
 
 In both cases, GitHub Pull Requests must be created in order to propose edits to the JSON resources that contain the translated labels. The Ace locales for each sub-package are:
 
@@ -51,9 +56,10 @@ In both cases, GitHub Pull Requests must be created in order to propose edits to
 * https://github.com/daisy/ace/tree/master/packages/ace-report/src/l10n/locales
 
 Note that Axe has its own locales / JSON resources, but the localization process is outside of Ace's control. Pull Requests can be submitted for review in Axe's own GitHub repository. See:
+
 https://github.com/dequelabs/axe-core/tree/develop/locales
 
-* Utilities
+# Utilities
 
 Under the hood, Ace utilizes the `i18next` library in order to handle the localization resources at runtime (i.e. JSON files). There are a number of utilities that can ease the process of comparing language keys / values, detecting missing entries, etc.:
 
