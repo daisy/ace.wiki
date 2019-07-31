@@ -11,6 +11,8 @@ The Ace CLI is made with several individual components (i.e. building blocks) wh
 The currently-supported languages are:
 * English
 * French
+* Spanish
+* Portuguese (Brazil)
 
 # Axe Localization
 
