@@ -57,6 +57,12 @@ In both cases, GitHub Pull Requests must be created in order to propose edits to
 * https://github.com/daisy/ace/tree/master/packages/ace-report-axe/src/l10n/locales
 * https://github.com/daisy/ace/tree/master/packages/ace-report/src/l10n/locales
 
+...please, also update the name of the language itself in these files:
+
+* https://github.com/daisy/ace/blob/master/packages/ace-core/src/l10n/localize.js
+* https://github.com/daisy/ace/blob/master/packages/ace-report-axe/src/l10n/localize.js
+* https://github.com/daisy/ace/blob/master/packages/ace-report/src/l10n/localize.js
+
 Note that Axe has its own locales / JSON resources, but the localization process is outside of Ace's control. Pull Requests can be submitted for review in Axe's own GitHub repository. See:
 
 https://github.com/dequelabs/axe-core/tree/develop/locales
