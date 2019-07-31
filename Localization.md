@@ -32,7 +32,7 @@ https://github.com/dequelabs/axe-core/blob/develop/README.md#localization
 
 (note that English is "baked in", other languages are externally-defined in JSON files)
 
-* Choosing a Language at Runtime
+# Choosing a Language at Runtime
 
 The Ace CLI (Command Line Interface) takes configuration parameters. The `--lang` parameter (or its `-l` shorter version) is used to specify the language, currently either of:
 * `en` (English)
