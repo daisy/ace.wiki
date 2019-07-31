@@ -9,10 +9,11 @@ The Ace CLI is made with several individual components (i.e. building blocks) wh
 * `ace-report`
 
 The currently-supported languages are:
-* English
-* French
-* Spanish
-* Portuguese (Brazil)
+
+* English (credits @marisademeglio @rdeltour @danielweck)
+* French (credits @danielweck @rdeltour)
+* Spanish (credits @nvdaes)
+* Portuguese-Brazil (credits @thiagoeec)
 
 # Axe Localization
 
