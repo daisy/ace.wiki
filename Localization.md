@@ -18,7 +18,7 @@ The currently-supported languages are:
 # Axe Localization
 
 Ace relies on the Axe library to execute (most) tests inside the individual HTML documents of EPUB publications.
-Axe implements its own localization strategy and techniques, in order to provide translations of the messages it generate in its validation report (e.g. rule descriptions, violations, etc.).
+Axe implements its own localization strategy and techniques, in order to provide translations of the messages it generates in its validation report (e.g. rule descriptions, violations, etc.).
 
 The currently-supported languages are:
 * English
