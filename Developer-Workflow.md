@@ -43,7 +43,10 @@ Additional commands introduced in [this Pull Request](https://github.com/daisy/a
 
 ## Dependency Maintenance
 
-* [`ncu`](https://www.npmjs.com/package/npm-check-updates) is recommended to discover out of date NPM packages, and to subsequently `yarn upgrade` or `rm -rf node_modules && rm yarn.lock && yarn install` (which, in both cases, will update `yarn.lock` to match frozen versions of the latest available and approved dependencies).
+* [`ncu`](https://www.npmjs.com/package/npm-check-updates) is recommended to discover out of date NPM packages, and to subsequently `yarn upgrade` or `rm -rf node_modules && rm yarn.lock && yarn install` (which, in both cases, will update `yarn.lock` to match frozen versions of the latest available and approved dependencies). Use `-x @types/node` to skip specific comma-separated packages.
+* [npm-check](https://www.npmjs.com/package/npm-check) is a useful alternative / complement to `ncu`. Use `--ignore @types/node` to skip specific packages. Use `npm-check --skip-unused --no-emoji` for cleaner shell output.
+* [david](https://www.npmjs.com/package/david) is a useful alternative / complement to `ncu`. The online service can be helpful too: https://david-dm.org/daisy/ace?type=dev
+* `yarn outdated` / `npm outdated` also helps :)
 
 Additional method introduced in [this Pull Request](https://github.com/daisy/ace/pull/236):
 
