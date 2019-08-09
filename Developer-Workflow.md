@@ -35,6 +35,10 @@ Additional commands introduced in [this Pull Request](https://github.com/daisy/a
 * `yarn build`: invoke this script any time the source code is modified, in order to ensure the `lib` subfolders of each Ace package are re-generated.
 * `node packages/ace-cli/bin/ace.js -V -f -o "PATH_TO_OUTPUT_FOLDER" "PATH_TO_EPUB_FILE"`: this is just an example of how to run the locally-built Ace CLI.
 
+Additional commands introduced in [this Pull Request](https://github.com/daisy/ace/pull/236):
+
+* `./compareAxeRunners.sh "PATH_TO_EPUB_FILE"`: this shell script invokes the Puppeteer-based Axe runner, followed by the Electron-based one (which is used by the Ace App / `ace-gui`). The script displays performance / timing information, and shows any differences in the generated `report.json` (there shouldn't be any other than the date/time of the evaluation).
+
 ## Dependency Maintenance
 
 * [`ncu`](https://www.npmjs.com/package/npm-check-updates) is recommended to discover out of date NPM packages, and to subsequently `yarn upgrade` or `rm -rf node_modules && rm yarn.lock && yarn install` (which, in both cases, will update `yarn.lock` to match frozen versions of the latest available and approved dependencies).
