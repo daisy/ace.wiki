@@ -33,6 +33,7 @@ Additional commands introduced in [this Pull Request](https://github.com/daisy/a
 ## Build, Run
 
 * `yarn build`: invoke this script any time the source code is modified, in order to ensure the `lib` subfolders of each Ace package are re-generated.
+* `yarn watch`: launch this script to automatically trigger the build step when code changes are detected.
 * `node packages/ace-cli/bin/ace.js -V -f -o "PATH_TO_OUTPUT_FOLDER" "PATH_TO_EPUB_FILE"`: this is just an example of how to run the locally-built Ace CLI.
 
 Additional commands introduced in [this Pull Request](https://github.com/daisy/ace/pull/236):
