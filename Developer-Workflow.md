@@ -45,6 +45,10 @@ Additional commands introduced in [this Pull Request](https://github.com/daisy/a
 
 * [`ncu`](https://www.npmjs.com/package/npm-check-updates) is recommended to discover out of date NPM packages, and to subsequently `yarn upgrade` or `rm -rf node_modules && rm yarn.lock && yarn install` (which, in both cases, will update `yarn.lock` to match frozen versions of the latest available and approved dependencies).
 
+Additional method introduced in [this Pull Request](https://github.com/daisy/ace/pull/236):
+
+* `package.json` contains a non-standard `innerPackageDependencies` JSON property which lists every NPM packages used by `@daisy` sub-packages in the `ace` mono-repository. When temporary renamed to `dependencies`, this allows `ncu` to check the entire dependency tree for updates.
+
 ## Localization (Translations)
 
 Please visit [this dedicated wiki page](https://github.com/daisy/ace-gui/wiki/Localization) to learn more about how language resources are created and maintained.
