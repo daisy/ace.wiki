@@ -23,6 +23,9 @@ Note that a special branch and build system is required to integrate the Ace cor
 ## Unit Tests
 
 * `yarn test`
+
+Additional commands introduced in [this Pull Request](https://github.com/daisy/ace/pull/236):
+
 * `yarn test-cli`
 * `yarn test-electron`
 * `yarn test-electron-cli`
