@@ -37,7 +37,8 @@ Additional commands introduced in [this Pull Request](https://github.com/daisy/a
 
 Additional commands introduced in [this Pull Request](https://github.com/daisy/ace/pull/236):
 
-* `./compareAxeRunners.sh "PATH_TO_EPUB_FILE"`: this shell script invokes the Puppeteer-based Axe runner, followed by the Electron-based one (which is used by the Ace App / `ace-gui`). The script displays performance / timing information, and shows any differences in the generated `report.json` (there shouldn't be any other than the date/time of the evaluation).
+* `node node_modules/electron/cli.js ./packages/ace-axe-runner-electron/lib/cli.js -V -f -o "PATH_TO_OUTPUT_FOLDER" "PATH_TO_EPUB_FILE"`: this is just an example of how to run the locally-built Ace CLI, via the Electron-based Axe runner (which is used by the Ace App / `ace-gui`) instead of the Puppeteer-based one (which is used by the Ace CLI).
+* `./compareAxeRunners.sh "PATH_TO_EPUB_FILE"`: this shell script invokes the Puppeteer-based Axe runner, followed by the Electron-based one. The script displays performance / timing information, and shows any differences in the generated `report.json` (there shouldn't be any other than the date/time of the evaluation).
 
 ## Dependency Maintenance
 
