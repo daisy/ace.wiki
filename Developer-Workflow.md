@@ -14,7 +14,7 @@ Note that a special branch and build system is required to integrate the Ace cor
 * `cd ace`
 * `git checkout master` (or any other suitable branch)
 * `rm -rf node_modules && rm -rf packages/*/node_modules` (this is really only needed if `yarn install` was already invoked) 
-* `rm -rf packages/*/lib` (this is really only needed if `yarn build` was already invoked)
+* `yarn clean-libs` or `rm -rf packages/*/lib` (this is really only needed if `yarn build` was already invoked)
 * `rm yarn.lock` (advanced step: this is not normally necessary, and should only be used to *upgrade* NPM dependencies, use with caution!)
 * `yarn cache clean` (this step is optional, only necessary if the package cache is causing issues)
 * `yarn install` (this will automatically invoke `yarn build`)
