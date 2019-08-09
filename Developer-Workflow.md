@@ -9,8 +9,6 @@ Note that a special branch and build system is required to integrate the Ace cor
 
 ## Initial Setup
 
-At the moment, Ace App depends on a special branch of the Ace core project, instead of the official NPM packages (see the above [Dependencies section](#dependencies)). The following steps are therefore necessary:
-
 * `cd MY_ACE_FOLDER` (choose your folder name / filesystem location)
 * `git clone https://github.com/daisy/ace.git`
 * `cd ace`
