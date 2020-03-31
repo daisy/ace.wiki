@@ -14,6 +14,7 @@ The currently-supported languages are:
 * French (credits @danielweck @rdeltour)
 * Spanish (credits @nvdaes)
 * Portuguese-Brazil (credits @thiagoeec)
+* Danish (credits @ddfreiling @MyDK)
 
 # Axe Localization
 
@@ -26,6 +27,9 @@ The currently-supported languages are:
 * German
 * Dutch
 * Japanese
+* Danish
+* Portuguese (Brazil)
+* Spanish
 
 See the Axe "readme":
 
