@@ -7,7 +7,7 @@ By default, the following command line arguments are used (these can be modified
 
 * `--outdir ace-reports` (this tells Ace to generate reports in a local folder named `ace-reports`)
 * `--subdir` (this asks Ace to create subfolders for each publication inside the main report folder)
-* `--force` (this instructs Ace to overwrite existing report folders, if any)
+* `--force` (this instructs Ace to overwrite the contents of existing report folders, if any)
 
 See CLI Command Line Interface documentation: https://daisy.github.io/ace/docs/cli/#options
 
