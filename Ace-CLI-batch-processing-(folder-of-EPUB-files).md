@@ -1,3 +1,4 @@
+```
 const ACE_ARGS = ["--force", "--outdir", "reports-ace", "--lang", "fr", "--subdir"]; // --verbose
 const PAUSE = 1000; // milliseconds
 
@@ -49,3 +50,4 @@ for (const epubFile of epubFiles) {
 }
 
 })();
+```
