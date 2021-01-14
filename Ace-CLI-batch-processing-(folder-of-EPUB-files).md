@@ -3,6 +3,8 @@
 
 (the `--verbose` command line argument is optional)
 
+Note that only the EPUB files are the root of the `./RELATIVE/OR/ABSOLUTE/PATH/TO/EPUBS/` folder are processed (not publications inside subfolders).
+
 By default, the following command line arguments are used (they can be modified at the top of the `ace.js` script):
 
 * `--outdir ace-reports` (this tells Ace to generate reports in a local folder named `ace-reports`)
