@@ -3,7 +3,7 @@
 
 (the `--verbose` command line argument is optional)
 
-Note that only EPUB files at the root of the designated folder (i.e. `./RELATIVE/OR/ABSOLUTE/PATH/TO/EPUBS/` in the example above) are processed, publications inside subfolders are ignored.
+Note that this utility script only processes EPUB files located at the root of the designated folder (i.e. `./RELATIVE/OR/ABSOLUTE/PATH/TO/EPUBS/` in the example above), publications inside subfolders are ignored.
 
 By default, the following command line arguments are used (they can be modified at the top of the `ace.js` script):
 
