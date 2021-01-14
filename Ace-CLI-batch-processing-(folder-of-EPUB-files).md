@@ -1,20 +1,18 @@
 
-`node ace.js ./RELATIVE/OR/ABSOLUTE/PATH/TO/EPUBS/ --verbose`  
+`node ace.js "./RELATIVE/OR/ABSOLUTE/PATH/TO/EPUBS/" --verbose`  
 
-(`--verbose` is optional)
+(the `--verbose` command line argument is optional)
 
-By default, the following options are used:
+By default, the following command line arguments are used (these can be modified at the top of the `ace.js` script):
 
-* `--outdir reports-ace` (this generates the reports in a folder named `reports-ace`)
-* `--subdir` (this creates subfolders in the report folder)
-* `--force` (this instructs Ace to overwrite existing report subfolders)
+* `--outdir ace-reports` (this tells Ace to generate reports in a local folder named `ace-reports`)
+* `--subdir` (this asks Ace to create subfolders for each publication inside the main report folder)
+* `--force` (this instructs Ace to overwrite existing report folders, if any)
 
-See documentation: https://daisy.github.io/ace/docs/cli/#options
-
-These options can be modified at the top of the `ace.js` script:
+See CLI Command Line Interface documentation: https://daisy.github.io/ace/docs/cli/#options
 
 ```javascript
-const ACE_ARGS = ["--force", "--outdir", "reports-ace", "--subdir"]; // --verbose, --lang en, etc.
+const ACE_ARGS = ["--force", "--outdir", "ace-reports", "--subdir"]; // --verbose, --lang en, etc.
 const PAUSE = 1000; // milliseconds
 
 // sudo npm install --unsafe-perm=true -g @daisy/ace@next
