@@ -1,4 +1,11 @@
-```
+
+`node ace.js ./RELATIVE/OR/ABSOLUTE/PATH/TO/EPUBS/ --verbose`  
+
+(`--verbose` is optional)
+
+...where the script `ace.js` is:
+
+```javascript
 const ACE_ARGS = ["--force", "--outdir", "reports-ace", "--lang", "fr", "--subdir"]; // --verbose
 const PAUSE = 1000; // milliseconds
 
