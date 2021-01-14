@@ -3,10 +3,18 @@
 
 (`--verbose` is optional)
 
-...where the script `ace.js` is:
+By default, the following options are used:
+
+* `--outdir reports-ace` (this generates the reports in a folder named `reports-ace`)
+* `--subdir` (this creates subfolders in the report folder)
+* `--force` (this instructs Ace to overwrite existing report subfolders)
+
+See documentation: https://daisy.github.io/ace/docs/cli/#options
+
+These options can be modified at the top of the `ace.js` script:
 
 ```javascript
-const ACE_ARGS = ["--force", "--outdir", "reports-ace", "--lang", "fr", "--subdir"]; // --verbose
+const ACE_ARGS = ["--force", "--outdir", "reports-ace", "--subdir"]; // --verbose, --lang en, etc.
 const PAUSE = 1000; // milliseconds
 
 // sudo npm install --unsafe-perm=true -g @daisy/ace@next
