@@ -3,13 +3,15 @@
 
 (the `--verbose` command line argument is optional)
 
-By default, the following command line arguments are used (these can be modified at the top of the `ace.js` script):
+By default, the following command line arguments are used (they can be modified at the top of the `ace.js` script):
 
 * `--outdir ace-reports` (this tells Ace to generate reports in a local folder named `ace-reports`)
 * `--subdir` (this asks Ace to create subfolders for each publication inside the main report folder)
 * `--force` (this instructs Ace to overwrite the contents of existing report folders, if any)
 
 CLI Command Line Interface documentation: https://daisy.github.io/ace/docs/cli/#options
+
+Note that a 1 second pause is added between each EPUB evaluation. This can be configured at the top of the `ace.js` script (the recommended minimum is 200 milliseconds):
 
 ```javascript
 const ACE_ARGS = ["--force", "--outdir", "ace-reports", "--subdir"]; // --verbose, --lang en, etc.
