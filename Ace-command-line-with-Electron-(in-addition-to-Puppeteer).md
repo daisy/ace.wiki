@@ -12,7 +12,7 @@
 # Check Ace Electron executables:
 
 * `which ace-electron` (e.g. `/usr/local/bin/ace-electron`)
-* `cat /usr/local/bin/ace-electron`, should be:
+* `cat /usr/local/bin/ace-electron`, should show:
 
 ```
 #!/usr/bin/env node
