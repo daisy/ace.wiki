@@ -19,7 +19,7 @@ Note that a 1 second pause is added between each EPUB evaluation. This can be co
 const ACE_ARGS = ["--force", "--outdir", "ace-reports", "--subdir"]; // --verbose, --lang en, etc.
 const PAUSE = 1000; // milliseconds
 
-// sudo npm install --unsafe-perm=true -g @daisy/ace@next
+// sudo npm install --unsafe-perm=true -g @daisy/ace
 
 const fs = require('fs');
 const path = require('path');
