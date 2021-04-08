@@ -1,13 +1,13 @@
 # Install Ace command line tool:
 
 * `sudo npm --global install electron --unsafe-perm=true`
-* `sudo npm --global install @daisy/ace@next --unsafe-perm=true`
+* `sudo npm --global install @daisy/ace --unsafe-perm=true`
 
 # Check installed Ace executables:
 
-* `ace -v` (e.g. `1.2.0-beta.13`)
-* `ace-http -v` (e.g. `1.2.0-beta.13`)
-* `ace-electron -v` (e.g. `1.2.0-beta.13`)
+* `ace -v` (e.g. `1.2.0`)
+* `ace-http -v` (e.g. `1.2.0`)
+* `ace-electron -v` (e.g. `1.2.0`)
 
 # Check Ace Electron executables:
 
