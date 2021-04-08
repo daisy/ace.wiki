@@ -44,6 +44,9 @@ https://github.com/dequelabs/axe-core/tree/develop/locales
 The Ace CLI (Command Line Interface) takes configuration parameters. The `--lang` parameter (or its `-l` shorter version) is used to specify the language, currently either of:
 * `en` (English)
 * `fr` (French)
+* `da` (Danish)
+* `es` (Spanish)
+* `pt_BR` (Portuguese, Brazil)
 * (other language codes are ignored, fallback to English)
 
 English is the default language, in the sense that it is used as a fallback any time a label is not translated in another language (i.e. not specified in the corresponding JSON resource).
