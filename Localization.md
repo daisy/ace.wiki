@@ -15,6 +15,7 @@ The currently-supported languages are:
 * Spanish (credits @nvdaes)
 * Portuguese-Brazil (credits @thiagoeec)
 * Danish (credits @ddfreiling @MyDK)
+* Japanese (credits @murata2makoto @shunito)
 
 # Axe Localization
 
