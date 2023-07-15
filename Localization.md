@@ -16,6 +16,7 @@ The currently-supported languages are:
 * Portuguese-Brazil (credits @thiagoeec)
 * Danish (credits @ddfreiling @MyDK)
 * Japanese (credits @murata2makoto @shunito)
+* German (credits ?)
 
 # Axe Localization
 
@@ -47,6 +48,8 @@ The Ace CLI (Command Line Interface) takes configuration parameters. The `--lang
 * `fr` (French)
 * `da` (Danish)
 * `es` (Spanish)
+* `ja` (Japanese)
+* `de` (German)
 * `pt_BR` (Portuguese, Brazil)
 * (other language codes are ignored, fallback to English)
 
