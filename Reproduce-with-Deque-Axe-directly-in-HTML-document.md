@@ -1,4 +1,4 @@
-1) before the closing `</head>` tag in your HTML document, add: `<script src="https://cdn.jsdelivr.net/npm/axe-core@4.10.2/axe.min.js"></script>`
+1) before the closing `</head>` tag in your HTML document, add: `<script src="https://cdn.jsdelivr.net/npm/axe-core@4.10.2/axe.min.js"></script>` (or `<script src="https://unpkg.com/@daisy/axe-core-for-ace@4.10.2-canary.3/axe.min.js"></script>`)
 2) before the closing `</body>` tag in your HTML document, add: 
 
 ```html
